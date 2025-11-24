@@ -1,6 +1,6 @@
 ### Introduction
 
-This lesson will explain the importance of good commit messages, how to write them, when to commit, and why having a history of good commits is so important!
+This lessoooon will explain the importance of good commit messages, how to write them, when to commit, and why having a history of good commits is so important!
 
 ### Lesson overview
 
